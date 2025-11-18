@@ -1,0 +1,33 @@
+{
+	"name": "vue3-inventory-component",
+	"private": true,
+	"version": "1.0.0",
+	"type": "module",
+	"scripts": {
+		"dev": "vite",
+		"build": "vue-tsc && vite build",
+		"preview": "vite preview",
+		"lint": "eslint . --fix",
+		"lint:no-fix": "eslint .",
+		"format": "prettier --write ."
+	},
+	"dependencies": {
+		"bootstrap": "^5.3.0",
+		"pinia": "^2.1.0",
+		"vue": "^3.3.0"
+	},
+	"devDependencies": {
+		"@types/node": "^24.10.1",
+		"@typescript-eslint/eslint-plugin": "^6.21.0",
+		"@typescript-eslint/parser": "^6.21.0",
+		"@vitejs/plugin-vue": "^4.2.0",
+		"eslint": "^8.0.0",
+		"eslint-config-prettier": "^9.0.0",
+		"eslint-plugin-vue": "^9.0.0",
+		"prettier": "^3.0.0",
+		"typescript": "^5.9.3",
+		"vite": "^4.3.0",
+		"vue-eslint-parser": "^10.2.0",
+		"vue-tsc": "^1.8.27"
+	}
+}
