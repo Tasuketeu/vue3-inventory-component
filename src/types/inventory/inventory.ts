@@ -1,5 +1,5 @@
 export interface InventoryItem {
-	id: string;
+	id: number;
 	name: string;
 	icon: string;
 	weight: number;
@@ -10,3 +10,5 @@ export interface InventoryState {
 }
 
 export const availableIcons = ['pumpkin.png', 'scream.png', 'watermelon.png'] as const;
+
+export type AvailableIcon = typeof availableIcons[number];

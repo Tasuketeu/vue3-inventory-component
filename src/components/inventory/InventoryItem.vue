@@ -99,10 +99,10 @@
 
 <script setup lang="ts">
 	import { computed } from 'vue';
-	import type { InventoryItem as InventoryItemType } from '@/types';
+	import type { InventoryItem } from '@/types/inventory/inventory';
 
 	interface Props {
-		item: InventoryItemType;
+		item: InventoryItem;
 	}
 
 	interface Emits {

@@ -4,6 +4,11 @@ import { fileURLToPath, URL } from 'node:url';
 
 export default defineConfig({
 	plugins: [vue()],
+	build: {
+		// Будет падать при ошибках TypeScript
+		minify: 'terser',
+		sourcemap: false
+	},
 	resolve: {
 		alias: {
 			'@': fileURLToPath(new URL('./src', import.meta.url)),
